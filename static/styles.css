@@ -1,0 +1,41 @@
+/* static/styles.css */
+:root{
+  --bg:#0b1020; --fg:#e7e9ee; --muted:#a8b0c0;
+  --card:#131a2e; --border:#253052;
+  --primary:#4f8cff; --danger:#ff5c7a; --secondary:#12b886;
+}
+
+*{ box-sizing:border-box; font-family: Vazirmatn, IranSans, Segoe UI, sans-serif; }
+html, body{ margin:0; padding:0; background:var(--bg); color:var(--fg); }
+a{ color:var(--primary); text-decoration:none; }
+
+.header{
+  padding:24px 20px; border-bottom:1px solid var(--border);
+  display:flex; align-items:center; gap:10px;
+}
+.header h1{ margin:0; font-size:20px; }
+
+.icon{ display:inline-block; line-height:1; }
+.icon.right{ float:right; margin-left:8px; }
+.icon.small{ font-size:16px; }   /* آیکون کوچک‌تر */
+
+.card{
+  background:var(--card); border:1px solid var(--border);
+  margin:16px 20px; padding:16px; border-radius:14px;
+}
+.card-title{ font-weight:700; margin-bottom:10px; display:flex; align-items:center; gap:8px; }
+
+.row{ display:flex; gap:16px; align-items:center; flex-wrap:wrap; margin:8px 0; }
+
+.btn{
+  display:inline-block; padding:10px 16px; border-radius:12px; border:1px solid transparent;
+  background:#243154; color:var(--fg); cursor:pointer; font-size:14px;
+}
+.btn:hover{ filter:brightness(1.1); }
+.btn.primary{ background:var(--primary); color:#fff; }
+.btn.secondary{ background:var(--secondary); color:#041115; }
+.btn.danger{ background:var(--danger); color:#1d0508; }
+.btn.ghost{ background:transparent; border:1px solid var(--border); color:var(--fg); }
+
+.note{ margin-top:10px; color:var(--muted); white-space:pre-wrap; }
+.footer{ padding:20px; text-align:center; color:var(--muted); }
